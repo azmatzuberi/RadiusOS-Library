@@ -169,8 +169,9 @@ It is a historical record. Files added or removed since the import are not refle
 | `terms` | yes | Lower-case words and phrases (anatomy, findings, exam names) that place dictated content in this field. Include plurals and spelling variants. |
 | `defaultNormalPlaceholder` | yes | Bracketed default-normal sentence used when nothing is dictated for the field. |
 | `absorbs` | optional | Ids of narrower fields this field subsumes. For example, `brain` absorbs `ventricles_and_csf_spaces`, `pituitary_and_sella` and others. Every id listed must exist as a field. |
+| `role` | optional | `header` (study context ahead of the findings), `closing` (conclusions after them) or `finding`; absent means `finding`. RadiusOS compares sentence placement between finding sections only. An absorbed field shares its container's role. |
 
-The 95 fields cover neuro, head & neck, chest, abdomen, pelvis and OB, spine, MSK, vascular, nuclear medicine, and report-structure sections (`history`, `technique`, `contrast`, `comparison`, `impression`, `recommendation`, `critical_result_communication`, …).
+The 94 fields cover neuro, head & neck, chest, abdomen, pelvis and OB, spine, MSK, vascular, nuclear medicine, and report-structure sections (`history`, `technique`, `comparison`, `impression`, `recommendation`, `critical_result_communication`, …), which carry a `role`.
 
 **`version`** is an integer that goes up with each published revision of the file. A release tag `field-library-vN` is cut when the file is at `version: N` (see [releases](#manifests-versions-and-releases)). The working copy on `main` can be ahead of the latest release.
 

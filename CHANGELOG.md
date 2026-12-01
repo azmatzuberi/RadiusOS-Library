@@ -6,13 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Field library: working copy at `version` 13 (not yet tagged; manifest still serves v10)
+### Field library: working copy at `version` 17 (not yet tagged; manifest still serves v10)
 
 Uploaded in several revisions, 2026-10-16 to 2026-10-30.
 
-- **Added fields:** `neck`, `radiation_dose_and_fluoroscopy_time`.
-- **Removed fields:** `complications`, `consent_and_sedation`, `estimated_blood_loss`, `lines_and_tubes`, `peripheral_arteries`, `postsurgical_changes`, `procedure`, `soft_tissues_of_the_neck`.
-- 101 → 95 fields; 11,389 → 10,738 terms.
+- **Added fields:** `neck`, `side`.
+- **Removed fields:** `complications`, `consent_and_sedation`, `contrast`, `estimated_blood_loss`, `lines_and_tubes`, `peripheral_arteries`, `postsurgical_changes`, `procedure`, `soft_tissues_of_the_neck`.
+- **Added `role`:** `header` on `history`, `technique`, `comparison`, `limitations`, `side`; `closing` on `impression`, `recommendation`, `critical_result_communication`; every other field is a finding. RadiusOS compares sentence placement between finding sections only. See [docs/field-library-roles-guide.md](docs/field-library-roles-guide.md).
+- 101 → 94 fields; 11,389 → 10,840 terms.
 - Removed a duplicate `field_library.json` that had been uploaded to the repo root by mistake.
 
 ### Repository
