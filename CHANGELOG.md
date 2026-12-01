@@ -12,7 +12,7 @@ Uploaded in several revisions, 2026-10-16 to 2026-10-30.
 
 - **Added fields:** `neck`, `side`.
 - **Removed fields:** `complications`, `consent_and_sedation`, `contrast`, `estimated_blood_loss`, `lines_and_tubes`, `peripheral_arteries`, `postsurgical_changes`, `procedure`, `soft_tissues_of_the_neck`.
-- **Added `role`:** `header` on `history`, `technique`, `comparison`, `limitations`, `side`; `closing` on `impression`, `recommendation`, `critical_result_communication`; every other field is a finding. RadiusOS compares sentence placement between finding sections only. See [docs/field-library-roles-guide.md](docs/field-library-roles-guide.md).
+- **Added `role`:** `header` on `history`, `technique`, `comparison`, `limitations`, `side`; `closing` on `impression`, `recommendation`, `critical_result_communication`; every other field is a finding. RadiusOS compares sentence placement between finding sections only.
 - 101 → 94 fields; 11,389 → 10,840 terms.
 - Removed a duplicate `field_library.json` that had been uploaded to the repo root by mistake.
 
