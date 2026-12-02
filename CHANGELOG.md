@@ -6,18 +6,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Field library: working copy at `version` 13 (not yet tagged; manifest still serves v10)
-
-Uploaded in several revisions, 2026-10-16 to 2026-10-30.
-
-- **Added fields:** `neck`, `radiation_dose_and_fluoroscopy_time`.
-- **Removed fields:** `complications`, `consent_and_sedation`, `estimated_blood_loss`, `lines_and_tubes`, `peripheral_arteries`, `postsurgical_changes`, `procedure`, `soft_tissues_of_the_neck`.
-- 101 → 95 fields; 11,389 → 10,738 terms.
-- Removed a duplicate `field_library.json` that had been uploaded to the repo root by mistake.
-
 ### Repository
 
 - Added `README.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `SECURITY.md` and a pull request template.
+
+## [field-library-v17] - 2026-12-03
+
+### Changed
+
+- **Added fields:** `neck`, `side`.
+- **Removed fields:** `complications`, `consent_and_sedation`, `contrast`, `estimated_blood_loss`, `lines_and_tubes`, `peripheral_arteries`, `postsurgical_changes`, `procedure`, `soft_tissues_of_the_neck`.
+- **Added `role`:** `header` on `history`, `technique`, `comparison`, `limitations`, `side`; `closing` on `impression`, `recommendation`, `critical_result_communication`; every other field is a finding. RadiusOS compares sentence placement between finding sections only.
+- **Added terms:** `hyperinflation`, `tortuous and calcified aorta`, `pre-PAE`, `history`, `[History]:`; `silicone granuloma` → `silicone breast granuloma`; `accessary`/`abberant artery` → `accessory`/`aberrant artery`.
+- **Absorption:** `mediastinum` now absorbs `thoracic_aorta_and_great_vessels` and `pulmonary_arteries` (previously the vascular container).
+- 101 → 94 fields; 11,389 → 10,845 terms.
+- Removed duplicate `field_library.json` copies uploaded by mistake to the repo root and to `fuse-rules/`.
+- Manifest now serves `field-library-v17` for RadiusOS 0.0 – 1.8.
 
 ## [term-expansion-v1] - 2026-11-19
 
@@ -67,6 +71,7 @@ Uploaded in several revisions, 2026-10-16 to 2026-10-30.
 - Moved the modality folders under `templates/`. Added the merged CT set (`templates/CT/_Merged/`) and the import log (`templates/_organize_report.csv`). Promoted from `dev` to `main` via PR #1.
 
 [Unreleased]: https://github.com/azmatzuberi/RadiusOS-Library/compare/fuse-rules-v2...HEAD
+[field-library-v17]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/field-library-v17
 [term-expansion-v1]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/term-expansion-v1
 [clu-commands-v1]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/clu-commands-v1
 [fuse-rules-v2]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/fuse-rules-v2

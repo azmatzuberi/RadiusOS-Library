@@ -68,6 +68,7 @@ File: `field-library/field_library.json`. The schema is described in [README →
 - **`headerAliases`** hold alternative header wordings found in templates (upper case).
 - **`defaultNormalPlaceholder`** must be a single bracketed sentence: `[ ... ]`.
 - **`absorbs`** may only list ids that exist as fields.
+- **`role`** is `header`, `closing` or `finding`, and absent means `finding`. Give it only to report-structure sections, since RadiusOS compares sentence placement between finding sections only. An absorbed field must share its container's role.
 - **Bump `version`** (integer) once per published revision. A release `field-library-vN` is cut when the file is at `version: N`.
 - Keep the file as valid, 2-space-indented JSON.
 

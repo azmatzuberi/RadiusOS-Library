@@ -169,8 +169,9 @@ It is a historical record. Files added or removed since the import are not refle
 | `terms` | yes | Lower-case words and phrases (anatomy, findings, exam names) that place dictated content in this field. Include plurals and spelling variants. |
 | `defaultNormalPlaceholder` | yes | Bracketed default-normal sentence used when nothing is dictated for the field. |
 | `absorbs` | optional | Ids of narrower fields this field subsumes. For example, `brain` absorbs `ventricles_and_csf_spaces`, `pituitary_and_sella` and others. Every id listed must exist as a field. |
+| `role` | optional | `header` (study context ahead of the findings), `closing` (conclusions after them) or `finding`; absent means `finding`. RadiusOS compares sentence placement between finding sections only. An absorbed field shares its container's role. |
 
-The 95 fields cover neuro, head & neck, chest, abdomen, pelvis and OB, spine, MSK, vascular, nuclear medicine, and report-structure sections (`history`, `technique`, `contrast`, `comparison`, `impression`, `recommendation`, `critical_result_communication`, …).
+The 94 fields cover neuro, head & neck, chest, abdomen, pelvis and OB, spine, MSK, vascular, nuclear medicine, and report-structure sections (`history`, `technique`, `comparison`, `impression`, `recommendation`, `critical_result_communication`, …), which carry a `role`.
 
 **`version`** is an integer that goes up with each published revision of the file. A release tag `field-library-vN` is cut when the file is at `version: N` (see [releases](#manifests-versions-and-releases)). The working copy on `main` can be ahead of the latest release.
 
@@ -301,14 +302,14 @@ Each component is released by a **git tag** named `<component>-vN`. The manifest
 ```json
 {
   "versions": [
-    { "fieldLibraryVersion": "field-library-v10", "minRadiusOS": "0.0", "maxRadiusOS": "1.8" }
+    { "fieldLibraryVersion": "field-library-v17", "minRadiusOS": "0.0", "maxRadiusOS": "1.8" }
   ]
 }
 ```
 
 | Component | Manifest | Current release | RadiusOS range |
 | --- | --- | --- | --- |
-| Field library | [`field_library_manifest.json`](manifests/field_library_manifest.json) | `field-library-v10` | 0.0 – 1.8 |
+| Field library | [`field_library_manifest.json`](manifests/field_library_manifest.json) | `field-library-v17` | 0.0 – 1.8 |
 | FUSE rules | [`fuse_rules_manifest.json`](manifests/fuse_rules_manifest.json) | `fuse-rules-v1` | 1.8 – 1.8 |
 
 The manifests are the source of truth. If this table disagrees with them, the manifests win. The content on a branch tip is not what's released. A release is whatever the tagged commit contains.
@@ -321,7 +322,7 @@ The manifests are the source of truth. If this table disagrees with them, the ma
 
 Step-by-step commands are in [CONTRIBUTING.md](CONTRIBUTING.md#releasing-a-component).
 
-Existing tags: `field-library-v9`, `field-library-v10`, `fuse-rules-v1`. See [CHANGELOG.md](CHANGELOG.md).
+Existing tags: `field-library-v9`, `field-library-v10`, `field-library-v17`, `fuse-rules-v1`, `fuse-rules-v2`, `term-expansion-v1`, `clu-commands-v1`. See [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
@@ -354,7 +355,6 @@ For `fuse_rules.json`, also:
 
 ## Known content issues
 
-- `field_library.json` on `main` is at internal `version` 13, but the manifest still serves `field-library-v10`. The changes since v10 are unreleased (see [CHANGELOG.md](CHANGELOG.md#unreleased)).
 - [`templates/CT/_Merged/CT WHOLE BODY.TXT`](templates/CT/_Merged/CT%20WHOLE%20BODY.TXT) doesn't follow the template format. It has no `Content`/`Prompt` headers and no BOM, uses an upper-case `.TXT` extension, and isn't listed in `_merge_notes.txt`.
 - Three other merged files omit the `Content` header line: `CT ABDOMEN.txt`, `CT ABDOMEN PELVIS.txt`, `CT CHEST LOW DOSE LUNG SCREENING.txt`.
 - `templates/Other/` contains test templates (`test.txt`, `test-15.txt`, `test-template.txt`).

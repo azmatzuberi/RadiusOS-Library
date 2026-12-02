@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "fields": {
     "brain": {
       "label": "BRAIN",
@@ -11538,6 +11538,7 @@
     "history": {
       "label": "HISTORY",
       "headerAliases": ["INDICATION", "CLINICAL INDICATION", "REASON FOR EXAM"],
+      "role": "header",
       "terms": [
         "clinical history",
         "indication",
@@ -11552,6 +11553,7 @@
     "technique": {
       "label": "TECHNIQUE",
       "headerAliases": ["PROTOCOL", "EXAMINATION TECHNIQUE", "EXAM TECHNIQUE", "SEQUENCES"],
+      "role": "header",
       "absorbs": ["side", "limitations"],
       "terms": [
         "technique",
@@ -11788,6 +11790,7 @@
     "side": {
       "label": "SIDE",
       "headerAliases": ["LATERALITY", "SIDE OF EXAMINATION"],
+      "role": "header",
       "terms": [
         "right side",
         "left side",
@@ -11801,6 +11804,7 @@
     "comparison": {
       "label": "COMPARISON",
       "headerAliases": ["PRIOR STUDIES", "COMPARISON STUDIES", "PRIORS"],
+      "role": "header",
       "terms": [
         "comparison",
         "compared to",
@@ -11816,6 +11820,7 @@
     "limitations": {
       "label": "LIMITATIONS",
       "headerAliases": ["TECHNICAL QUALITY", "EXAM QUALITY", "LIMITATIONS OF THE EXAMINATION"],
+      "role": "header",
       "terms": [
         "limitation",
         "limitations",
@@ -11875,6 +11880,7 @@
     "impression": {
       "label": "IMPRESSION",
       "headerAliases": ["CONCLUSION", "SUMMARY", "IMPRESSION AND RECOMMENDATION"],
+      "role": "closing",
       "absorbs": ["recommendation", "critical_result_communication"],
       "terms": ["impression", "in summary", "in conclusion", "impressions"],
       "defaultNormalPlaceholder": "[Dictated by the interpreting radiologist.]"
@@ -11882,6 +11888,7 @@
     "recommendation": {
       "label": "RECOMMENDATION",
       "headerAliases": ["RECOMMENDATIONS", "FOLLOW-UP", "RECOMMEND", "FOLLOW-UP RECOMMENDATIONS"],
+      "role": "closing",
       "terms": [
         "recommendation",
         "follow-up recommended",
@@ -11897,6 +11904,7 @@
     "critical_result_communication": {
       "label": "CRITICAL RESULT COMMUNICATION",
       "headerAliases": ["CRITICAL RESULTS", "CRITICAL FINDINGS", "COMMUNICATION"],
+      "role": "closing",
       "terms": [
         "critical result",
         "critical finding",
