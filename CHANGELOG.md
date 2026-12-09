@@ -1,6 +1,6 @@
 # Changelog
 
-Notable changes to the RadiusOS content library. Each component is versioned and released on its own by git tag (`field-library-vN`, `fuse-rules-vN`). See [README → Manifests, versions and releases](README.md#manifests-versions-and-releases).
+Notable changes to the RadiusOS content library. Each component is versioned and released on its own by git tag (`field-library-vN`, `fuse-rules-vN`, `term-expansion-vN`, `clu-commands-vN`, `abbreviations-vN`). See [README → Manifests, versions and releases](README.md#manifests-versions-and-releases).
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
@@ -9,6 +9,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Repository
 
 - Added `README.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `SECURITY.md` and a pull request template.
+- Documented the abbreviations component in the README and CONTRIBUTING, and added abbreviations, term expansions and CLU commands to the pull request template.
+
+## [abbreviations-v1] - 2026-12-08
+
+### Added
+
+- First release of the abbreviations list (`abbreviations/abbreviations.json`, `version` 1): 115 short forms, each with the full wording it expands into.
+- `manifests/abbreviations_manifest.json`: `abbreviations-v1` for RadiusOS 1.0 – 1.8.
 
 ## [field-library-v17] - 2026-12-03
 
@@ -70,7 +78,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Moved the modality folders under `templates/`. Added the merged CT set (`templates/CT/_Merged/`) and the import log (`templates/_organize_report.csv`). Promoted from `dev` to `main` via PR #1.
 
-[Unreleased]: https://github.com/azmatzuberi/RadiusOS-Library/compare/fuse-rules-v2...HEAD
+[Unreleased]: https://github.com/azmatzuberi/RadiusOS-Library/compare/abbreviations-v1...HEAD
+[abbreviations-v1]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/abbreviations-v1
 [field-library-v17]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/field-library-v17
 [term-expansion-v1]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/term-expansion-v1
 [clu-commands-v1]: https://github.com/azmatzuberi/RadiusOS-Library/releases/tag/clu-commands-v1
