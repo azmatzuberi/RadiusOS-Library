@@ -1,6 +1,6 @@
 # RadiusOS Library
 
-The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation and reporting app. This repository holds data, not code. It has six parts:
+The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation and reporting app. This repository holds data, not code. It has seven parts:
 
 | Component | Path | What RadiusOS uses it for |
 | --- | --- | --- |
@@ -9,6 +9,7 @@ The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation
 | **FUSE rules** | [`fuse-rules/`](fuse-rules/) | Guideline-based follow-up recommendations, triggered by findings in the dictation |
 | **Term expansions** | [`term-expansion/term_expansion.json`](term-expansion/term_expansion.json) | Default dictated terms, each with the wording it expands into report sections |
 | **CLU commands** | [`clu-commands/clu_commands.json`](clu-commands/clu_commands.json) | Names, labels and wording for the built-in slash commands and radiology calculators |
+| **Abbreviations** | [`abbreviations/abbreviations.json`](abbreviations/abbreviations.json) | Short forms (`Hx`, `PROM`, `Lt`, …), each with the full wording it expands into |
 | **Manifests** | [`manifests/`](manifests/) | Which released version of each component supports which RadiusOS versions |
 
 > [!WARNING]
@@ -24,6 +25,7 @@ The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation
 - [FUSE rules](#fuse-rules)
 - [Term expansions](#term-expansions)
 - [CLU commands](#clu-commands)
+- [Abbreviations](#abbreviations)
 - [Manifests, versions and releases](#manifests-versions-and-releases)
 - [Branches](#branches)
 - [Validating changes](#validating-changes)
@@ -36,6 +38,8 @@ The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation
 
 ```text
 .
+├── abbreviations/
+│   └── abbreviations.json          # 115 abbreviations (v1)
 ├── clu-commands/
 │   └── clu_commands.json           # 6 built-in slash commands, 10 calculator names (v1)
 ├── field-library/
@@ -46,8 +50,11 @@ The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation
 ├── term-expansion/
 │   └── term_expansion.json         # 245 default dictated terms (v1)
 ├── manifests/
+│   ├── abbreviations_manifest.json
+│   ├── clu_commands_manifest.json
 │   ├── field_library_manifest.json # release tag -> supported RadiusOS range
-│   └── fuse_rules_manifest.json
+│   ├── fuse_rules_manifest.json
+│   └── term_expansion_manifest.json
 ├── templates/
 │   ├── CT/            (120)        # one .txt per template variant
 │   │   └── _Merged/   (34)         # consolidated CT templates + _merge_notes.txt
@@ -295,6 +302,31 @@ Each term carries one or more sections with wording: `findingRows` (one sentence
 
 ---
 
+## Abbreviations
+
+[`abbreviations/abbreviations.json`](abbreviations/abbreviations.json) lists short forms and the full wording each one stands for, so RadiusOS can expand them in dictated text. It covers clinical shorthand (`Hx`, `Fx`, `NPO`, `WNL`), obstetric and musculoskeletal terms (`PPROM`, `DCDA`, `SSP`, `LHBT`), laterality and position (`Lt`, `Rt`, `Prox`, `Dist`) and a few symbols (`&`, `@`, `<`, `>`).
+
+```json
+{
+  "version": 1,
+  "abbreviations": [
+    { "abbreviation": "PROM", "expansion": "premature rupture of membranes" },
+    { "abbreviation": "TAH/BSO", "expansion": "total abdominal hysterectomy and bilateral salpingo-oophorectomy" }
+  ]
+}
+```
+
+| Key | Required | Description |
+| --- | --- | --- |
+| `version` | yes | Integer. Goes up with each published revision. A release tag `abbreviations-vN` is cut when the file is at `version: N`. |
+| `abbreviations` | yes | List of entries. |
+| `abbreviation` | yes | The short form as it is dictated or typed. Case is preserved (`Hx`, `Lt`, `PROM`). It can contain a slash or be a symbol. |
+| `expansion` | yes | The full wording it stands for. |
+
+It is released like the other components: tag `abbreviations-vN` and the [`abbreviations_manifest.json`](manifests/abbreviations_manifest.json) entry (see [below](#manifests-versions-and-releases)).
+
+---
+
 ## Manifests, versions and releases
 
 Each component is released by a **git tag** named `<component>-vN`. The manifest maps tags to the RadiusOS versions that support them:
@@ -311,6 +343,9 @@ Each component is released by a **git tag** named `<component>-vN`. The manifest
 | --- | --- | --- | --- |
 | Field library | [`field_library_manifest.json`](manifests/field_library_manifest.json) | `field-library-v17` | 0.0 – 1.8 |
 | FUSE rules | [`fuse_rules_manifest.json`](manifests/fuse_rules_manifest.json) | `fuse-rules-v1` | 1.8 – 1.8 |
+| Term expansions | [`term_expansion_manifest.json`](manifests/term_expansion_manifest.json) | `term-expansion-v1` | 1.0 – 1.8 |
+| CLU commands | [`clu_commands_manifest.json`](manifests/clu_commands_manifest.json) | `clu-commands-v1` | 1.0 – 1.8 |
+| Abbreviations | [`abbreviations_manifest.json`](manifests/abbreviations_manifest.json) | `abbreviations-v1` | 1.0 – 1.8 |
 
 The manifests are the source of truth. If this table disagrees with them, the manifests win. The content on a branch tip is not what's released. A release is whatever the tagged commit contains.
 
@@ -322,7 +357,7 @@ The manifests are the source of truth. If this table disagrees with them, the ma
 
 Step-by-step commands are in [CONTRIBUTING.md](CONTRIBUTING.md#releasing-a-component).
 
-Existing tags: `field-library-v9`, `field-library-v10`, `field-library-v17`, `fuse-rules-v1`, `fuse-rules-v2`, `term-expansion-v1`, `clu-commands-v1`. See [CHANGELOG.md](CHANGELOG.md).
+Existing tags: `field-library-v9`, `field-library-v10`, `field-library-v17`, `fuse-rules-v1`, `fuse-rules-v2`, `term-expansion-v1`, `clu-commands-v1`, `abbreviations-v1`. See [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
@@ -358,6 +393,7 @@ For `fuse_rules.json`, also:
 - [`templates/CT/_Merged/CT WHOLE BODY.TXT`](templates/CT/_Merged/CT%20WHOLE%20BODY.TXT) doesn't follow the template format. It has no `Content`/`Prompt` headers and no BOM, uses an upper-case `.TXT` extension, and isn't listed in `_merge_notes.txt`.
 - Three other merged files omit the `Content` header line: `CT ABDOMEN.txt`, `CT ABDOMEN PELVIS.txt`, `CT CHEST LOW DOSE LUNG SCREENING.txt`.
 - `templates/Other/` contains test templates (`test.txt`, `test-15.txt`, `test-template.txt`).
+- [`abbreviations/abbreviations.json`](abbreviations/abbreviations.json) lists `Hx` and `HX` as separate entries with the same expansion, and `Comlliac` expands to `common illiac` (likely a misspelling of "common iliac" in both). Entry formatting is also mixed (compact and spaced braces).
 
 ---
 

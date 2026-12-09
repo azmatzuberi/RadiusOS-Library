@@ -9,6 +9,7 @@ This repository is clinical content that RadiusOS reads at runtime. A typo in a 
 - [Editing FUSE rules](#editing-fuse-rules)
 - [Editing term expansions](#editing-term-expansions)
 - [Editing CLU commands](#editing-clu-commands)
+- [Editing abbreviations](#editing-abbreviations)
 - [Releasing a component](#releasing-a-component)
 - [Commit messages](#commit-messages)
 - [Pull request checklist](#pull-request-checklist)
@@ -131,6 +132,18 @@ Rules the app's validator (`validateCluCommandLibrary` in radiusmd-frontend) enf
 
 ---
 
+## Editing abbreviations
+
+File: `abbreviations/abbreviations.json`. It lists short forms and the wording they expand into (described in [README → Abbreviations](README.md#abbreviations)).
+
+- **Each entry** is `{ "abbreviation": "...", "expansion": "..." }`, with both values filled in. Keep one entry per line so diffs stay small.
+- **Check for duplicates first**, ignoring case. The same short form listed twice (for example `Hx` and `HX`) is ambiguous.
+- **Spell expansions out in full and spell-check them.** An expansion goes into the report as written, so it counts as clinical wording under the radiologist sign-off rule in [Ground rules](#ground-rules).
+- **Bump `version`** (integer) on **any** change. A release `abbreviations-vN` is cut when the file is at `version: N`.
+- Keep the file as valid JSON.
+
+---
+
 ## Releasing a component
 
 Releases are annotated tags on the content commit, followed by a commit that updates the manifest. Using the field library as the example:
@@ -155,7 +168,7 @@ git checkout dev && git merge --ff-only main && git push origin dev
 
 For FUSE rules use tag `fuse-rules-vN`, tag message `FUSE rules vN`, and `manifests/fuse_rules_manifest.json`.
 
-For term expansions use tag `term-expansion-vN`, tag message `Term expansion vN`, and `manifests/term_expansion_manifest.json`. For CLU commands use tag `clu-commands-vN`, tag message `CLU commands vN`, and `manifests/clu_commands_manifest.json`.
+For term expansions use tag `term-expansion-vN`, tag message `Term expansion vN`, and `manifests/term_expansion_manifest.json`. For CLU commands use tag `clu-commands-vN`, tag message `CLU commands vN`, and `manifests/clu_commands_manifest.json`. For abbreviations use tag `abbreviations-vN`, tag message `Abbreviations vN`, and `manifests/abbreviations_manifest.json`.
 
 So far each release has *replaced* the previous manifest entry. If an older release must keep serving older RadiusOS versions, *add* an entry and make the RadiusOS ranges non-overlapping instead.
 
