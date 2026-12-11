@@ -43,7 +43,7 @@ The clinical content library behind **RadiusOS**, RadiusMD's radiology dictation
 ├── clu-commands/
 │   └── clu_commands.json           # 6 built-in slash commands, 10 calculator names (v1)
 ├── field-library/
-│   └── field_library.json          # 95 fields, ~10.7k terms (working copy, internal version 13)
+│   └── field_library.json          # 122 fields, ~11k terms (v18)
 ├── fuse-rules/
 │   ├── fuse_rules.json             # 11 guideline rules (DRAFT)
 │   └── fuse_rules.schema.json      # JSON Schema (draft 2020-12), editor aid
@@ -173,12 +173,12 @@ It is a historical record. Files added or removed since the import are not refle
 | *field id* (object key) | yes | `snake_case` identifier, for example `thyroid` or `spinal_canal_and_cord`. Other fields reference it in `absorbs`. |
 | `label` | yes | Upper-case section header written into reports. |
 | `headerAliases` | most fields | Alternative template headers that map to this field. |
-| `terms` | yes | Lower-case words and phrases (anatomy, findings, exam names) that place dictated content in this field. Include plurals and spelling variants. |
+| `terms` | yes | Lower-case words and phrases (anatomy, findings, exam names) that place dictated content in this field. Include plurals and spelling variants. A plain string applies to every modality; `{ "term": "meniscal tear", "only": ["MR"] }` applies only to reports of the listed modalities (`US`, `MR`, `CT`, `XR`, `NM`, `IR`). Needs RadiusOS 1.8.188 or later. |
 | `defaultNormalPlaceholder` | yes | Bracketed default-normal sentence used when nothing is dictated for the field. |
 | `absorbs` | optional | Ids of narrower fields this field subsumes. For example, `brain` absorbs `ventricles_and_csf_spaces`, `pituitary_and_sella` and others. Every id listed must exist as a field. |
 | `role` | optional | `header` (study context ahead of the findings), `closing` (conclusions after them) or `finding`; absent means `finding`. RadiusOS compares sentence placement between finding sections only. An absorbed field shares its container's role. |
 
-The 94 fields cover neuro, head & neck, chest, abdomen, pelvis and OB, spine, MSK, vascular, nuclear medicine, and report-structure sections (`history`, `technique`, `comparison`, `impression`, `recommendation`, `critical_result_communication`, …), which carry a `role`.
+The 122 fields cover neuro, head & neck, chest, abdomen, pelvis and OB, spine, MSK, vascular, nuclear medicine, and report-structure sections (`history`, `technique`, `comparison`, `impression`, `recommendation`, `critical_result_communication`, …), which carry a `role`.
 
 **`version`** is an integer that goes up with each published revision of the file. A release tag `field-library-vN` is cut when the file is at `version: N` (see [releases](#manifests-versions-and-releases)). The working copy on `main` can be ahead of the latest release.
 
@@ -341,7 +341,7 @@ Each component is released by a **git tag** named `<component>-vN`. The manifest
 
 | Component | Manifest | Current release | RadiusOS range |
 | --- | --- | --- | --- |
-| Field library | [`field_library_manifest.json`](manifests/field_library_manifest.json) | `field-library-v17` | 0.0 – 1.8 |
+| Field library | [`field_library_manifest.json`](manifests/field_library_manifest.json) | `field-library-v18` | 1.8.188 – 1.8 (`field-library-v17`: 0.0 – 1.8.187) |
 | FUSE rules | [`fuse_rules_manifest.json`](manifests/fuse_rules_manifest.json) | `fuse-rules-v1` | 1.8 – 1.8 |
 | Term expansions | [`term_expansion_manifest.json`](manifests/term_expansion_manifest.json) | `term-expansion-v1` | 1.0 – 1.8 |
 | CLU commands | [`clu_commands_manifest.json`](manifests/clu_commands_manifest.json) | `clu-commands-v1` | 1.0 – 1.8 |

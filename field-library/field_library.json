@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "fields": {
     "brain": {
       "label": "BRAIN",
@@ -3217,7 +3217,6 @@
         "MEDIASTINAL LYMPH NODES"
       ],
       "absorbs": ["heart", "thoracic_aorta_and_great_vessels", "pulmonary_arteries", "hila"],
-      
       "terms": [
         "mediastinum",
         "mediastinal",
@@ -6615,7 +6614,12 @@
     },
     "maternal_structures": {
       "label": "MATERNAL STRUCTURES",
-      "headerAliases": ["MATERNAL CERVIX", "CERVICAL LENGTH", "MATERNAL ADNEXA", "MATERNAL ANATOMY"],
+      "headerAliases": [
+        "MATERNAL CERVIX",
+        "CERVICAL LENGTH",
+        "MATERNAL ADNEXA",
+        "MATERNAL ANATOMY"
+      ],
       "terms": [
         "cervical length",
         "maternal cervix",
@@ -6695,6 +6699,30 @@
         "c5",
         "c6",
         "c7",
+        "t3",
+        "t4",
+        "t5",
+        "t6",
+        "t7",
+        "t8",
+        "t9",
+        "t10",
+        "t11",
+        "t12",
+        "t1 vertebral body",
+        "t2 vertebral body",
+        "t1 level",
+        "t2 level",
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
         "atlas",
         "odontoid",
         "thoracic spine",
@@ -6709,11 +6737,6 @@
         "lumbar vertebra",
         "lumbar vertebrae",
         "lumbosacral",
-        "l1",
-        "l2",
-        "l3",
-        "l4",
-        "l5",
         "sacrum",
         "sacral",
         "coccyx",
@@ -6780,25 +6803,6 @@
         "foraminotomy",
         "corpectomy",
         "vertebrectomy",
-        "t3",
-        "t4",
-        "t5",
-        "t6",
-        "t7",
-        "t8",
-        "t9",
-        "t10",
-        "t11",
-        "t12",
-        "t1 vertebral body",
-        "t2 vertebral body",
-        "t1 level",
-        "t2 level",
-        "s1",
-        "s2",
-        "s3",
-        "s4",
-        "s5",
         "vertebral pedicle",
         "vertebral pedicles",
         "lamina",
@@ -6867,7 +6871,11 @@
     },
     "vertebral_bodies": {
       "label": "VERTEBRAL BODIES",
-      "headerAliases": ["VERTEBRAL BODIES AND MARROW", "VERTEBRAL BODY HEIGHTS", "VERTEBRAL MARROW"],
+      "headerAliases": [
+        "VERTEBRAL BODIES AND MARROW",
+        "VERTEBRAL BODY HEIGHTS",
+        "VERTEBRAL MARROW"
+      ],
       "terms": [
         "vertebral body",
         "vertebral bodies",
@@ -7179,6 +7187,146 @@
         "provocative discography"
       ],
       "defaultNormalPlaceholder": "[Preserved disc spaces.]"
+    },
+    "c1_c2_level": {
+      "label": "C1-C2 LEVEL",
+      "terms": ["c1-c2", "c1-c2 level", "c1-2", "c1-2 level", "c1 c2", "c1/c2"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "c2_c3_level": {
+      "label": "C2-C3 LEVEL",
+      "terms": ["c2-c3", "c2-c3 level", "c2-3", "c2-3 level", "c2 c3", "c2/c3"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "c3_c4_level": {
+      "label": "C3-C4 LEVEL",
+      "terms": ["c3-c4", "c3-c4 level", "c3-4", "c3-4 level", "c3 c4", "c3/c4"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "c4_c5_level": {
+      "label": "C4-C5 LEVEL",
+      "terms": ["c4-c5", "c4-c5 level", "c4-5", "c4-5 level", "c4 c5", "c4/c5"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "c5_c6_level": {
+      "label": "C5-C6 LEVEL",
+      "terms": ["c5-c6", "c5-c6 level", "c5-6", "c5-6 level", "c5 c6", "c5/c6"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "c6_c7_level": {
+      "label": "C6-C7 LEVEL",
+      "terms": ["c6-c7", "c6-c7 level", "c6-7", "c6-7 level", "c6 c7", "c6/c7"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "c7_t1_level": {
+      "label": "C7-T1 LEVEL",
+      "terms": ["c7-t1", "c7-t1 level", "c7-1", "c7-1 level", "c7 t1", "c7/t1"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t1_t2_level": {
+      "label": "T1-T2 LEVEL",
+      "terms": ["t1-t2", "t1-t2 level", "t1-2", "t1-2 level", "t1 t2", "t1/t2"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t2_t3_level": {
+      "label": "T2-T3 LEVEL",
+      "terms": ["t2-t3", "t2-t3 level", "t2-3", "t2-3 level", "t2 t3", "t2/t3"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t3_t4_level": {
+      "label": "T3-T4 LEVEL",
+      "terms": ["t3-t4", "t3-t4 level", "t3-4", "t3-4 level", "t3 t4", "t3/t4"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t4_t5_level": {
+      "label": "T4-T5 LEVEL",
+      "terms": ["t4-t5", "t4-t5 level", "t4-5", "t4-5 level", "t4 t5", "t4/t5"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t5_t6_level": {
+      "label": "T5-T6 LEVEL",
+      "terms": ["t5-t6", "t5-t6 level", "t5-6", "t5-6 level", "t5 t6", "t5/t6"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t6_t7_level": {
+      "label": "T6-T7 LEVEL",
+      "terms": ["t6-t7", "t6-t7 level", "t6-7", "t6-7 level", "t6 t7", "t6/t7"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t7_t8_level": {
+      "label": "T7-T8 LEVEL",
+      "terms": ["t7-t8", "t7-t8 level", "t7-8", "t7-8 level", "t7 t8", "t7/t8"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t8_t9_level": {
+      "label": "T8-T9 LEVEL",
+      "terms": ["t8-t9", "t8-t9 level", "t8-9", "t8-9 level", "t8 t9", "t8/t9"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t9_t10_level": {
+      "label": "T9-T10 LEVEL",
+      "terms": ["t9-t10", "t9-t10 level", "t9-10", "t9-10 level", "t9 t10", "t9/t10"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t10_t11_level": {
+      "label": "T10-T11 LEVEL",
+      "terms": ["t10-t11", "t10-t11 level", "t10-11", "t10-11 level", "t10 t11", "t10/t11"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t11_t12_level": {
+      "label": "T11-T12 LEVEL",
+      "terms": ["t11-t12", "t11-t12 level", "t11-12", "t11-12 level", "t11 t12", "t11/t12"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "t12_l1_level": {
+      "label": "T12-L1 LEVEL",
+      "terms": ["t12-l1", "t12-l1 level", "t12-1", "t12-1 level", "t12 l1", "t12/l1"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "l1_l2_level": {
+      "label": "L1-L2 LEVEL",
+      "terms": ["l1-l2", "l1-l2 level", "l1-2", "l1-2 level", "l1 l2", "l1/l2"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "l2_l3_level": {
+      "label": "L2-L3 LEVEL",
+      "terms": ["l2-l3", "l2-l3 level", "l2-3", "l2-3 level", "l2 l3", "l2/l3"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "l3_l4_level": {
+      "label": "L3-L4 LEVEL",
+      "terms": ["l3-l4", "l3-l4 level", "l3-4", "l3-4 level", "l3 l4", "l3/l4"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "l4_l5_level": {
+      "label": "L4-L5 LEVEL",
+      "terms": ["l4-l5", "l4-l5 level", "l4-5", "l4-5 level", "l4 l5", "l4/l5"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "l5_s1_level": {
+      "label": "L5-S1 LEVEL",
+      "terms": ["l5-s1", "l5-s1 level", "l5-1", "l5-1 level", "l5 s1", "l5/s1"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "s1_s2_level": {
+      "label": "S1-S2 LEVEL",
+      "terms": ["s1-s2", "s1-s2 level", "s1-2", "s1-2 level", "s1 s2", "s1/s2"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "s2_s3_level": {
+      "label": "S2-S3 LEVEL",
+      "terms": ["s2-s3", "s2-s3 level", "s2-3", "s2-3 level", "s2 s3", "s2/s3"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "s3_s4_level": {
+      "label": "S3-S4 LEVEL",
+      "terms": ["s3-s4", "s3-s4 level", "s3-4", "s3-4 level", "s3 s4", "s3/s4"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
+    },
+    "s4_s5_level": {
+      "label": "S4-S5 LEVEL",
+      "terms": ["s4-s5", "s4-s5 level", "s4-5", "s4-5 level", "s4 s5", "s4/s5"],
+      "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "spinal_canal_and_cord": {
       "label": "SPINAL CANAL AND CORD",
@@ -9156,8 +9304,36 @@
         "vertebral_bodies",
         "facet_joints",
         "paraspinal_soft_tissues",
-        "intervertebral_discs",
         "spinal_canal_and_cord",
+        "intervertebral_discs",
+        "c1_c2_level",
+        "c2_c3_level",
+        "c3_c4_level",
+        "c4_c5_level",
+        "c5_c6_level",
+        "c6_c7_level",
+        "c7_t1_level",
+        "t1_t2_level",
+        "t2_t3_level",
+        "t3_t4_level",
+        "t4_t5_level",
+        "t5_t6_level",
+        "t6_t7_level",
+        "t7_t8_level",
+        "t8_t9_level",
+        "t9_t10_level",
+        "t10_t11_level",
+        "t11_t12_level",
+        "t12_l1_level",
+        "l1_l2_level",
+        "l2_l3_level",
+        "l3_l4_level",
+        "l4_l5_level",
+        "l5_s1_level",
+        "s1_s2_level",
+        "s2_s3_level",
+        "s3_s4_level",
+        "s4_s5_level",
         "hips_and_bony_pelvis",
         "shoulder",
         "humerus",
@@ -9675,7 +9851,11 @@
     },
     "soft_tissues": {
       "label": "SOFT TISSUES",
-      "headerAliases": ["VISUALIZED SOFT TISSUES", "SUBCUTANEOUS TISSUES", "SOFT TISSUE STRUCTURES"],
+      "headerAliases": [
+        "VISUALIZED SOFT TISSUES",
+        "SUBCUTANEOUS TISSUES",
+        "SOFT TISSUE STRUCTURES"
+      ],
       "absorbs": ["muscles_and_tendons"],
       "terms": [
         "soft tissue",
@@ -10122,11 +10302,7 @@
         "LOWER EXTREMITY ARTERIES",
         "ARTERIAL DUPLEX"
       ],
-      "absorbs": [
-        "veins",
-        "stents_grafts_and_access",
-        "inferior_vena_cava"
-      ],
+      "absorbs": ["veins", "stents_grafts_and_access", "inferior_vena_cava"],
       "terms": [
         "vascular",
         "vasculature",
