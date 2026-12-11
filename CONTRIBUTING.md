@@ -65,7 +65,7 @@ Templates live in `templates/<Modality>/`. The format is described in [README â†
 File: `field-library/field_library.json`. The schema is described in [README â†’ Field library](README.md#field-library).
 
 - **Field ids** are `snake_case` and stable. RadiusOS and other fields' `absorbs` lists refer to them. Renaming or removing a field is a breaking change, so record it in the changelog.
-- **`label`** is upper case. **`terms`** are lower case and should include plurals and common spelling variants. Before adding a term, check whether another field already lists it, so the same phrase doesn't map to two sections by accident.
+- **`label`** is upper case. **`terms`** are lower case and should include plurals and common spelling variants. Before adding a term, check whether another field already lists it, so the same phrase doesn't map to two sections by accident. A term that belongs to some modalities only is written `{ "term": "meniscal tear", "only": ["MR"] }` (codes `US`, `MR`, `CT`, `XR`, `NM`, `IR`) and stays listed once; never add an empty `only`, write a plain string instead. A file holding one needs RadiusOS 1.8.188 or later, so keep it out of a manifest range that includes older builds.
 - **`headerAliases`** hold alternative header wordings found in templates (upper case).
 - **`defaultNormalPlaceholder`** must be a single bracketed sentence: `[ ... ]`.
 - **`absorbs`** may only list ids that exist as fields.

@@ -1,5 +1,6 @@
 {
   "versions": [
-    { "fieldLibraryVersion": "field-library-v17", "minRadiusOS": "0.0", "maxRadiusOS": "1.8" }
+    { "fieldLibraryVersion": "field-library-v17", "minRadiusOS": "0.0", "maxRadiusOS": "1.8.187" },
+    { "fieldLibraryVersion": "field-library-v18", "minRadiusOS": "1.8.188", "maxRadiusOS": "1.8" }
   ]
 }
