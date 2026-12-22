@@ -115,6 +115,6 @@
     { "abbreviation": "Dist", "expansion": "distal" },
     { "abbreviation": "PS", "expansion": "peak systolic" },
     { "abbreviation": "trans", "expansion": "transverse" },
-    { "abbreviation": "UP", "expansion": "upper pole" }
+    { "abbreviation": "Up", "expansion": "upper pole" }
   ]
 }
