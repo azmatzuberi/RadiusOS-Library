@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 23,
   "fields": {
     "brain": {
       "label": "BRAIN",
@@ -86,9 +86,6 @@
         "germinal matrix",
         "caudothalamic groove",
         "periventricular leukomalacia",
-        "dat scan",
-        "brain perfusion scan",
-        "amyloid pet",
         "caudate nuclei",
         "cerebellar hemispheres",
         "cerebral peduncles",
@@ -137,7 +134,6 @@
         "pontine infarct",
         "thalamic infarct",
         "basal ganglia infarct",
-        "striatal uptake",
         "substantia nigra",
         "cortical ribbon",
         "deep gray nuclei",
@@ -157,11 +153,8 @@
         "centrum semiovale",
         "external capsule",
         "mammillary bodies",
-        "fdg pet brain",
         "brain fdg",
         "cerebral perfusion",
-        "brain death scan",
-        "tau pet",
         "temporal pole",
         "frontal pole",
         "occipital pole",
@@ -286,7 +279,6 @@
       ],
       "terms": [
         "extra-axial",
-        "extra axial",
         "extraaxial",
         "subdural",
         "subdural space",
@@ -318,7 +310,6 @@
         "meningioma",
         "meningiomas",
         "dural based mass",
-        "dural-based mass",
         "dural thickening",
         "dural enhancement",
         "pachymeningeal enhancement",
@@ -416,7 +407,10 @@
     },
     "cranial_nerves": {
       "label": "CRANIAL NERVES",
-      "headerAliases": ["VISUALIZED CRANIAL NERVES", "CRANIAL NERVE ANATOMY"],
+      "headerAliases": [
+        "VISUALIZED CRANIAL NERVES",
+        "CRANIAL NERVE ANATOMY"
+      ],
       "terms": [
         "cranial nerve",
         "cranial nerves",
@@ -625,7 +619,7 @@
         "transverse sinus thrombosis",
         "sigmoid sinus thrombosis"
       ],
-      "defaultNormalPlaceholder": "[Normal in course and caliber without aneurysm, stenosis, or occlusion.]"
+      "defaultNormalPlaceholder": "[Normal in course and caliber without aneurysm.]"
     },
     "skull_and_scalp": {
       "label": "SKULL AND SCALP",
@@ -638,7 +632,10 @@
         "SCALP",
         "EXTRACRANIAL SOFT TISSUES"
       ],
-      "absorbs": ["facial_bones", "orbits"],
+      "absorbs": [
+        "facial_bones",
+        "orbits"
+      ],
       "terms": [
         "skull",
         "calvarium",
@@ -700,7 +697,6 @@
         "occipital condyle",
         "occipital condyles",
         "atlanto-occipital dissociation",
-        "basion-dens interval",
         "clivus fracture",
         "skull base foramina",
         "foramen ovale",
@@ -894,7 +890,9 @@
         "SINONASAL CAVITY",
         "NASAL CAVITY AND SEPTUM"
       ],
-      "absorbs": ["temporal_bones"],
+      "absorbs": [
+        "temporal_bones"
+      ],
       "terms": [
         "paranasal sinus",
         "paranasal sinuses",
@@ -1163,7 +1161,6 @@
         "pe tube",
         "pe tubes",
         "myringotomy",
-        "bone-anchored hearing aid",
         "stapedectomy",
         "stapedotomy",
         "mastoid bowl",
@@ -1507,7 +1504,6 @@
         "lingual nerve",
         "ludwig angina",
         "salivary gland scintigraphy",
-        "salivary gland scan",
         "salivary excretion",
         "parotid uptake",
         "submandibular uptake",
@@ -1711,7 +1707,11 @@
     },
     "thyroid": {
       "label": "THYROID",
-      "headerAliases": ["THYROID GLAND", "THYROID BED", "THYROID UPTAKE"],
+      "headerAliases": [
+        "THYROID GLAND",
+        "THYROID BED",
+        "THYROID UPTAKE"
+      ],
       "terms": [
         "thyroid",
         "thyroid gland",
@@ -1843,7 +1843,6 @@
         "thyroid inferno",
         "thyroid ultrasound",
         "thyroid sonogram",
-        "thyroid scan",
         "thyroid scintigraphy",
         "thyroid imaging",
         "tc-99m thyroid",
@@ -1853,10 +1852,6 @@
         "radioactive iodine",
         "radioiodine therapy",
         "radioiodine ablation",
-        "whole body iodine scan",
-        "whole body radioiodine scan",
-        "post therapy scan",
-        "diagnostic whole body scan",
         "thyroid remnant",
         "thyroid remnants",
         "remnant thyroid tissue",
@@ -1875,7 +1870,6 @@
         "autonomously functioning nodule",
         "autonomously functioning thyroid nodule",
         "plummer disease",
-        "graves' disease",
         "diffusely increased thyroid uptake",
         "isthmic nodule",
         "isthmus nodule",
@@ -1884,14 +1878,15 @@
         "thyroid lobe volume",
         "ti-rads category",
         "tirads category",
-        "lymphocytic thyroiditis",
-        "post-thyroidectomy"
+        "lymphocytic thyroiditis"
       ],
       "defaultNormalPlaceholder": "[Normal in size without discrete nodule.]"
     },
     "parathyroid_glands": {
       "label": "PARATHYROID GLANDS",
-      "headerAliases": ["PARATHYROID"],
+      "headerAliases": [
+        "PARATHYROID"
+      ],
       "terms": [
         "parathyroid",
         "parathyroid gland",
@@ -1899,7 +1894,6 @@
         "sestamibi",
         "parathyroid glands",
         "parathyroidectomy",
-        "parathyroid scan",
         "parathyroid hyperplasia",
         "ectopic parathyroid",
         "parathyroid adenomas",
@@ -1920,12 +1914,9 @@
         "parathyroid ultrasound",
         "parathyroid 4d ct",
         "four dimensional ct",
-        "four-dimensional ct",
         "multiphase ct parathyroid",
         "dual phase parathyroid",
-        "dual-phase parathyroid",
         "dual phase sestamibi",
-        "dual-phase sestamibi",
         "early and delayed sestamibi",
         "delayed sestamibi",
         "early sestamibi",
@@ -1933,7 +1924,6 @@
         "technetium-99m sestamibi",
         "tc-99m sestamibi",
         "sestamibi parathyroid",
-        "sestamibi scan",
         "sestamibi washout",
         "retained sestamibi",
         "persistent sestamibi uptake",
@@ -2208,7 +2198,6 @@
         "society of radiologists in ultrasound",
         "sru criteria",
         "sru consensus criteria",
-        "ica/cca ratio",
         "ica/cca ps ratio",
         "ica/cca ed ratio",
         "peak systolic ratio",
@@ -2509,7 +2498,9 @@
         "LUNGS AND AIRWAYS",
         "LUNG BASES"
       ],
-      "absorbs": ["pleura"],
+      "absorbs": [
+        "pleura"
+      ],
       "terms": [
         "lung",
         "lungs",
@@ -2557,7 +2548,6 @@
         "lung volume reduction",
         "lung-rads",
         "lungrads",
-        "lung rads",
         "lung-rads 1",
         "lung-rads one",
         "lungrads 1",
@@ -2594,18 +2584,12 @@
         "subsolid nodule",
         "subsolid nodules",
         "part solid nodule",
-        "part-solid nodule",
         "part solid nodules",
-        "part-solid nodules",
         "solid nodule",
         "ground-glass nodule",
-        "ground glass nodule",
         "ground-glass nodules",
-        "ground glass nodules",
         "ground-glass opacity",
-        "ground glass opacity",
         "ground-glass opacities",
-        "ground glass opacities",
         "ground-glass attenuation",
         "pure ground glass",
         "consolidative opacity",
@@ -2852,7 +2836,11 @@
     },
     "pleura": {
       "label": "PLEURA",
-      "headerAliases": ["PLEURAL SPACES", "PLEURA AND PLEURAL SPACES", "PLEURAL SURFACES"],
+      "headerAliases": [
+        "PLEURAL SPACES",
+        "PLEURA AND PLEURAL SPACES",
+        "PLEURAL SURFACES"
+      ],
       "terms": [
         "pleura",
         "pleural",
@@ -2896,7 +2884,6 @@
         "calcified pleural plaque",
         "calcified pleural plaques",
         "asbestos-related pleural disease",
-        "asbestos related pleural disease",
         "pleural mass",
         "pleural masses",
         "pleural nodule",
@@ -2973,7 +2960,6 @@
         "trace pleural effusions",
         "layering pleural effusion",
         "free-flowing pleural effusion",
-        "free flowing pleural effusion",
         "empyema necessitans",
         "pleural empyema",
         "pleural infection",
@@ -3000,7 +2986,10 @@
         "TRACHEA",
         "CENTRAL AIRWAYS"
       ],
-      "absorbs": ["thyroid", "parathyroid_glands"],
+      "absorbs": [
+        "thyroid",
+        "parathyroid_glands"
+      ],
       "terms": [
         "airway",
         "airways",
@@ -3093,7 +3082,6 @@
         "bronchial dilatation",
         "dilated bronchi",
         "signet ring sign",
-        "signet-ring sign",
         "tram track",
         "bronchoarterial ratio",
         "broncho-arterial ratio",
@@ -3126,7 +3114,6 @@
         "cardiac bronchus",
         "subglottic tracheal stenosis",
         "post intubation stenosis",
-        "post-intubation stenosis",
         "postintubation stenosis",
         "post tracheostomy stenosis",
         "tracheoesophageal fistula",
@@ -3135,7 +3122,6 @@
         "bronchoesophageal fistula",
         "saber-sheath trachea",
         "sabre-sheath trachea",
-        "saber sheath trachea",
         "tracheal wall",
         "tracheal walls",
         "tracheal wall thickening",
@@ -3216,7 +3202,12 @@
         "CARDIOMEDIASTINAL SILHOUETTE",
         "MEDIASTINAL LYMPH NODES"
       ],
-      "absorbs": ["heart", "thoracic_aorta_and_great_vessels", "pulmonary_arteries", "hila"],
+      "absorbs": [
+        "heart",
+        "thoracic_aorta_and_great_vessels",
+        "pulmonary_arteries",
+        "hila"
+      ],
       "terms": [
         "mediastinum",
         "mediastinal",
@@ -3598,8 +3589,6 @@
         "exercise stress",
         "treadmill stress",
         "spect mpi",
-        "rubidium pet",
-        "cardiac pet",
         "ammonia n13",
         "n-13 ammonia",
         "stress defect",
@@ -3669,8 +3658,6 @@
         "pulmonary vein",
         "pulmonary veins",
         "pulmonary venous return",
-        "v/q scan",
-        "vq scan",
         "ventilation perfusion",
         "matched defect",
         "mismatched defect",
@@ -3725,11 +3712,8 @@
         "anomalous pulmonary venous return",
         "partial anomalous pulmonary venous return",
         "scimitar vein",
-        "perfusion scan",
         "perfusion scintigraphy",
         "lung perfusion",
-        "lung perfusion scan",
-        "ventilation scan",
         "ventilation scintigraphy",
         "v/q mismatch",
         "vq mismatch",
@@ -3740,11 +3724,9 @@
         "low probability v/q",
         "intermediate probability",
         "very low probability",
-        "normal perfusion scan",
         "subsegmental defect",
         "subsegmental defects",
         "wedge-shaped defect",
-        "wedge shaped defect",
         "tc-99m maa",
         "macroaggregated albumin",
         "xenon ventilation",
@@ -3753,7 +3735,6 @@
         "segmental filling defect",
         "segmental filling defects",
         "swan-ganz",
-        "swan ganz",
         "pulmonary artery catheter",
         "pa catheter"
       ],
@@ -3761,7 +3742,11 @@
     },
     "thoracic_aorta_and_great_vessels": {
       "label": "THORACIC AORTA AND GREAT VESSELS",
-      "headerAliases": ["THORACIC AORTA", "GREAT VESSELS", "THORACIC VASCULATURE"],
+      "headerAliases": [
+        "THORACIC AORTA",
+        "GREAT VESSELS",
+        "THORACIC VASCULATURE"
+      ],
       "terms": [
         "thoracic aorta",
         "aortic root",
@@ -3913,8 +3898,13 @@
     },
     "chest_wall": {
       "label": "CHEST WALL",
-      "headerAliases": ["SOFT TISSUES OF THE CHEST", "DIAPHRAGM"],
-      "absorbs": ["breasts"],
+      "headerAliases": [
+        "SOFT TISSUES OF THE CHEST",
+        "DIAPHRAGM"
+      ],
+      "absorbs": [
+        "breasts"
+      ],
       "terms": [
         "chest wall",
         "thoracic wall",
@@ -3975,7 +3965,6 @@
         "post thoracotomy",
         "thoracotomy changes",
         "post sternotomy",
-        "post-sternotomy",
         "rib spreading",
         "rib resection",
         "rib plating",
@@ -4184,17 +4173,12 @@
         "breast masses",
         "breast lesion",
         "breast lesions",
-        "oval mass",
-        "round mass",
-        "circumscribed mass",
-        "circumscribed masses",
         "indistinct margins",
         "spiculated margins",
         "microlobulated margins",
         "angular margins",
         "obscured margins",
         "fat-containing mass",
-        "fat containing mass",
         "oil cysts",
         "lipoma of the breast",
         "hamartoma",
@@ -4377,7 +4361,6 @@
         "couinaud",
         "portal hypertension",
         "hepatopetal",
-        "budd-chiari",
         "hepatic lesions",
         "hepatic segments",
         "hepatic cysts",
@@ -4421,7 +4404,6 @@
         "lr-5",
         "lr-m",
         "lr-tiv",
-        "lr m",
         "lr five",
         "fatty liver",
         "steatotic liver",
@@ -4602,7 +4584,6 @@
         "hepatobiliary scan",
         "hepatobiliary scintigraphy",
         "gallbladder ejection fraction",
-        "biliary to bowel transit",
         "gallbladder ejection fraction value",
         "cholangiocarcinoma",
         "cholesterolosis",
@@ -4722,14 +4703,16 @@
         "external biliary drain",
         "internal-external biliary drain",
         "bile duct stent",
-        "cholecystostomy tube",
-        "post-cholecystectomy"
+        "cholecystostomy tube"
       ],
       "defaultNormalPlaceholder": "[Gallbladder is normal without calculus or wall thickening. No biliary dilatation.]"
     },
     "pancreas": {
       "label": "PANCREAS",
-      "headerAliases": ["PANCREAS AND PANCREATIC DUCT", "PANCREATIC PARENCHYMA"],
+      "headerAliases": [
+        "PANCREAS AND PANCREATIC DUCT",
+        "PANCREATIC PARENCHYMA"
+      ],
       "terms": [
         "pancreas",
         "pancreatic",
@@ -4780,7 +4763,6 @@
         "necrotizing pancreatitis",
         "interstitial edematous pancreatitis",
         "walled-off necrosis",
-        "walled off necrosis",
         "peripancreatic fluid",
         "peripancreatic fat stranding",
         "peripancreatic collection",
@@ -4839,7 +4821,10 @@
     },
     "spleen": {
       "label": "SPLEEN",
-      "headerAliases": ["SPLENIC PARENCHYMA", "SPLEEN AND SPLENIC VESSELS"],
+      "headerAliases": [
+        "SPLENIC PARENCHYMA",
+        "SPLEEN AND SPLENIC VESSELS"
+      ],
       "terms": [
         "spleen",
         "splenic",
@@ -4917,17 +4902,17 @@
         "splenic bed",
         "splenic fossa",
         "tc-99m sulfur colloid spleen",
-        "liver spleen scan",
         "heat damaged red blood cell",
         "splenic uptake",
-        "splenic calcification",
-        "post-splenectomy"
+        "splenic calcification"
       ],
       "defaultNormalPlaceholder": "[No splenomegaly.]"
     },
     "adrenal_glands": {
       "label": "ADRENAL GLANDS",
-      "headerAliases": ["ADRENALS"],
+      "headerAliases": [
+        "ADRENALS"
+      ],
       "terms": [
         "adrenal",
         "adrenals",
@@ -4969,9 +4954,7 @@
         "nodular adrenal hyperplasia",
         "adrenal atrophy",
         "lipid rich adenoma",
-        "lipid-rich adenoma",
         "lipid poor adenoma",
-        "lipid-poor adenoma",
         "adrenal washout",
         "absolute washout",
         "relative washout",
@@ -5103,7 +5086,6 @@
         "renal oncocytoma",
         "angiomyolipomas",
         "fat-containing renal mass",
-        "fat containing renal mass",
         "renal pseudotumor",
         "column of bertin",
         "columns of bertin",
@@ -5156,7 +5138,6 @@
         "ureteral stents",
         "double j stent",
         "jj stent",
-        "double-j stent",
         "nephrostomy",
         "nephrostomy catheter",
         "percutaneous nephrostomy",
@@ -5250,7 +5231,6 @@
         "renal resistive index",
         "resistive index of the kidney",
         "renal transplant evaluation",
-        "renal scan",
         "tc-99m mag3",
         "diuretic renogram",
         "furosemide washout",
@@ -5261,7 +5241,6 @@
         "differential function of the kidneys",
         "renal uptake",
         "renal perfusion",
-        "renal perfusion scan",
         "captopril renogram",
         "ace inhibitor renography",
         "cortical transit",
@@ -5388,10 +5367,8 @@
         "solid phase gastric emptying",
         "percent retention",
         "four hour retention",
-        "gi bleeding scan",
         "tagged red blood cell",
         "labeled red cell",
-        "meckel scan",
         "ectopic gastric mucosa",
         "type 2 hiatal hernia",
         "type 3 hiatal hernia",
@@ -5512,13 +5489,18 @@
     },
     "peritoneum_and_mesentery": {
       "label": "PERITONEUM AND MESENTERY",
-      "headerAliases": ["PERITONEUM", "PERITONEAL CAVITY", "MESENTERY", "OMENTUM", "FREE FLUID"],
+      "headerAliases": [
+        "PERITONEUM",
+        "PERITONEAL CAVITY",
+        "MESENTERY",
+        "OMENTUM",
+        "FREE FLUID"
+      ],
       "terms": [
         "peritoneum",
         "peritoneal",
         "peritoneal cavity",
         "ascites",
-        "free fluid",
         "peritoneal carcinomatosis",
         "peritoneal nodularity",
         "mesenteric fat stranding",
@@ -5529,7 +5511,6 @@
         "omental caking",
         "omental fat",
         "peritoneal nodules",
-        "free fluid collections",
         "free air",
         "pneumoperitoneum",
         "loculated ascites",
@@ -5565,7 +5546,10 @@
     },
     "retroperitoneum": {
       "label": "RETROPERITONEUM",
-      "headerAliases": ["RETROPERITONEAL STRUCTURES", "PERINEPHRIC SPACES"],
+      "headerAliases": [
+        "RETROPERITONEAL STRUCTURES",
+        "PERINEPHRIC SPACES"
+      ],
       "terms": [
         "retroperitoneum",
         "retroperitoneal",
@@ -5769,7 +5753,9 @@
     },
     "bladder": {
       "label": "BLADDER",
-      "headerAliases": ["URINARY BLADDER"],
+      "headerAliases": [
+        "URINARY BLADDER"
+      ],
       "terms": [
         "bladder",
         "urinary bladder",
@@ -5806,7 +5792,6 @@
         "urachal remnant",
         "urachal cyst",
         "bladder outlet obstruction",
-        "post-void residual",
         "vesicoureteral reflux",
         "bladder neck",
         "bladder base",
@@ -5825,7 +5810,9 @@
     },
     "uterus": {
       "label": "UTERUS",
-      "headerAliases": ["CERVIX"],
+      "headerAliases": [
+        "CERVIX"
+      ],
       "terms": [
         "uterus",
         "uterine",
@@ -6185,7 +6172,9 @@
     },
     "adnexa": {
       "label": "ADNEXA",
-      "headerAliases": ["FALLOPIAN TUBES"],
+      "headerAliases": [
+        "FALLOPIAN TUBES"
+      ],
       "terms": [
         "adnexa",
         "adnexal",
@@ -6248,16 +6237,13 @@
       "label": "CUL-DE-SAC",
       "terms": [
         "cul-de-sac",
-        "cul de sac",
         "pouch of douglas",
         "posterior cul-de-sac",
         "free fluid in the pelvis",
         "fluid in the pelvis",
         "pelvic free fluid",
         "cul-de-sac fluid",
-        "cul de sac fluid",
         "fluid in the cul-de-sac",
-        "fluid in the cul de sac",
         "pouch of douglas fluid",
         "douglas pouch",
         "rectouterine pouch",
@@ -6296,7 +6282,13 @@
     },
     "scrotum_and_testes": {
       "label": "SCROTUM AND TESTES",
-      "headerAliases": ["SCROTUM", "TESTES", "SCROTAL CONTENTS", "EPIDIDYMIS", "SPERMATIC CORD"],
+      "headerAliases": [
+        "SCROTUM",
+        "TESTES",
+        "SCROTAL CONTENTS",
+        "EPIDIDYMIS",
+        "SPERMATIC CORD"
+      ],
       "terms": [
         "scrotum",
         "scrotal",
@@ -6335,7 +6327,6 @@
         "testicular lymphoma",
         "testicular microlithiasis",
         "bell clapper deformity",
-        "bell-clapper deformity",
         "spermatic cord torsion",
         "twisted spermatic cord",
         "whirlpool sign of the cord",
@@ -6406,7 +6397,10 @@
         "FETAL PRESENTATION",
         "NUCHAL TRANSLUCENCY"
       ],
-      "absorbs": ["placenta_and_amniotic_fluid", "maternal_structures"],
+      "absorbs": [
+        "placenta_and_amniotic_fluid",
+        "maternal_structures"
+      ],
       "terms": [
         "gestational sac",
         "yolk sac",
@@ -6459,7 +6453,6 @@
         "fetal extremity",
         "gestational sacs",
         "fetal heartbeat",
-        "crown-rump length",
         "fetal weight",
         "fetal growth",
         "fetal growth restriction",
@@ -6525,7 +6518,12 @@
     },
     "placenta_and_amniotic_fluid": {
       "label": "PLACENTA AND AMNIOTIC FLUID",
-      "headerAliases": ["PLACENTA", "AMNIOTIC FLUID", "UMBILICAL CORD", "CORD"],
+      "headerAliases": [
+        "PLACENTA",
+        "AMNIOTIC FLUID",
+        "UMBILICAL CORD",
+        "CORD"
+      ],
       "terms": [
         "placenta",
         "placental",
@@ -6554,7 +6552,6 @@
         "complete previa",
         "marginal previa",
         "low-lying placenta",
-        "low lying placenta",
         "placental location",
         "fundal placenta",
         "placental abruption",
@@ -6689,7 +6686,6 @@
         "spinal",
         "cervical spine",
         "c-spine",
-        "c spine",
         "cervical vertebra",
         "cervical vertebrae",
         "c1",
@@ -6727,13 +6723,11 @@
         "odontoid",
         "thoracic spine",
         "t-spine",
-        "t spine",
         "thoracic vertebra",
         "thoracic vertebrae",
         "dorsal spine",
         "lumbar spine",
         "l-spine",
-        "l spine",
         "lumbar vertebra",
         "lumbar vertebrae",
         "lumbosacral",
@@ -6815,7 +6809,11 @@
     },
     "alignment": {
       "label": "ALIGNMENT",
-      "headerAliases": ["SPINAL ALIGNMENT", "VERTEBRAL ALIGNMENT", "ALIGNMENT AND CURVATURE"],
+      "headerAliases": [
+        "SPINAL ALIGNMENT",
+        "VERTEBRAL ALIGNMENT",
+        "ALIGNMENT AND CURVATURE"
+      ],
       "terms": [
         "alignment",
         "spinal alignment",
@@ -6957,7 +6955,10 @@
     },
     "facet_joints": {
       "label": "FACET JOINTS",
-      "headerAliases": ["POSTERIOR ELEMENTS", "FACETS"],
+      "headerAliases": [
+        "POSTERIOR ELEMENTS",
+        "FACETS"
+      ],
       "terms": [
         "facet",
         "facet joint",
@@ -7086,7 +7087,12 @@
     },
     "intervertebral_discs": {
       "label": "INTERVERTEBRAL DISCS",
-      "headerAliases": ["DISCS", "DISC LEVELS", "DISC SPACES", "DISC HEIGHTS"],
+      "headerAliases": [
+        "DISCS",
+        "DISC LEVELS",
+        "DISC SPACES",
+        "DISC HEIGHTS"
+      ],
       "terms": [
         "disc",
         "discs",
@@ -7130,7 +7136,6 @@
         "inferiorly migrated disc",
         "superiorly migrated disc",
         "disc migration",
-        "disc-osteophyte complex",
         "disc osteophyte bar",
         "disc space narrowing",
         "disc space height loss",
@@ -7190,142 +7195,282 @@
     },
     "c1_c2_level": {
       "label": "C1-C2 LEVEL",
-      "terms": ["c1-c2", "c1-c2 level", "c1-2", "c1-2 level", "c1 c2", "c1/c2"],
+      "terms": [
+        "c1-c2",
+        "c1-c2 level",
+        "c1-2",
+        "c1-2 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "c2_c3_level": {
       "label": "C2-C3 LEVEL",
-      "terms": ["c2-c3", "c2-c3 level", "c2-3", "c2-3 level", "c2 c3", "c2/c3"],
+      "terms": [
+        "c2-c3",
+        "c2-c3 level",
+        "c2-3",
+        "c2-3 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "c3_c4_level": {
       "label": "C3-C4 LEVEL",
-      "terms": ["c3-c4", "c3-c4 level", "c3-4", "c3-4 level", "c3 c4", "c3/c4"],
+      "terms": [
+        "c3-c4",
+        "c3-c4 level",
+        "c3-4",
+        "c3-4 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "c4_c5_level": {
       "label": "C4-C5 LEVEL",
-      "terms": ["c4-c5", "c4-c5 level", "c4-5", "c4-5 level", "c4 c5", "c4/c5"],
+      "terms": [
+        "c4-c5",
+        "c4-c5 level",
+        "c4-5",
+        "c4-5 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "c5_c6_level": {
       "label": "C5-C6 LEVEL",
-      "terms": ["c5-c6", "c5-c6 level", "c5-6", "c5-6 level", "c5 c6", "c5/c6"],
+      "terms": [
+        "c5-c6",
+        "c5-c6 level",
+        "c5-6",
+        "c5-6 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "c6_c7_level": {
       "label": "C6-C7 LEVEL",
-      "terms": ["c6-c7", "c6-c7 level", "c6-7", "c6-7 level", "c6 c7", "c6/c7"],
+      "terms": [
+        "c6-c7",
+        "c6-c7 level",
+        "c6-7",
+        "c6-7 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "c7_t1_level": {
       "label": "C7-T1 LEVEL",
-      "terms": ["c7-t1", "c7-t1 level", "c7-1", "c7-1 level", "c7 t1", "c7/t1"],
+      "terms": [
+        "c7-t1",
+        "c7-t1 level",
+        "c7-1",
+        "c7-1 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t1_t2_level": {
       "label": "T1-T2 LEVEL",
-      "terms": ["t1-t2", "t1-t2 level", "t1-2", "t1-2 level", "t1 t2", "t1/t2"],
+      "terms": [
+        "t1-t2",
+        "t1-t2 level",
+        "t1-2",
+        "t1-2 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t2_t3_level": {
       "label": "T2-T3 LEVEL",
-      "terms": ["t2-t3", "t2-t3 level", "t2-3", "t2-3 level", "t2 t3", "t2/t3"],
+      "terms": [
+        "t2-t3",
+        "t2-t3 level",
+        "t2-3",
+        "t2-3 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t3_t4_level": {
       "label": "T3-T4 LEVEL",
-      "terms": ["t3-t4", "t3-t4 level", "t3-4", "t3-4 level", "t3 t4", "t3/t4"],
+      "terms": [
+        "t3-t4",
+        "t3-t4 level",
+        "t3-4",
+        "t3-4 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t4_t5_level": {
       "label": "T4-T5 LEVEL",
-      "terms": ["t4-t5", "t4-t5 level", "t4-5", "t4-5 level", "t4 t5", "t4/t5"],
+      "terms": [
+        "t4-t5",
+        "t4-t5 level",
+        "t4-5",
+        "t4-5 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t5_t6_level": {
       "label": "T5-T6 LEVEL",
-      "terms": ["t5-t6", "t5-t6 level", "t5-6", "t5-6 level", "t5 t6", "t5/t6"],
+      "terms": [
+        "t5-t6",
+        "t5-t6 level",
+        "t5-6",
+        "t5-6 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t6_t7_level": {
       "label": "T6-T7 LEVEL",
-      "terms": ["t6-t7", "t6-t7 level", "t6-7", "t6-7 level", "t6 t7", "t6/t7"],
+      "terms": [
+        "t6-t7",
+        "t6-t7 level",
+        "t6-7",
+        "t6-7 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t7_t8_level": {
       "label": "T7-T8 LEVEL",
-      "terms": ["t7-t8", "t7-t8 level", "t7-8", "t7-8 level", "t7 t8", "t7/t8"],
+      "terms": [
+        "t7-t8",
+        "t7-t8 level",
+        "t7-8",
+        "t7-8 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t8_t9_level": {
       "label": "T8-T9 LEVEL",
-      "terms": ["t8-t9", "t8-t9 level", "t8-9", "t8-9 level", "t8 t9", "t8/t9"],
+      "terms": [
+        "t8-t9",
+        "t8-t9 level",
+        "t8-9",
+        "t8-9 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t9_t10_level": {
       "label": "T9-T10 LEVEL",
-      "terms": ["t9-t10", "t9-t10 level", "t9-10", "t9-10 level", "t9 t10", "t9/t10"],
+      "terms": [
+        "t9-t10",
+        "t9-t10 level",
+        "t9-10",
+        "t9-10 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t10_t11_level": {
       "label": "T10-T11 LEVEL",
-      "terms": ["t10-t11", "t10-t11 level", "t10-11", "t10-11 level", "t10 t11", "t10/t11"],
+      "terms": [
+        "t10-t11",
+        "t10-t11 level",
+        "t10-11",
+        "t10-11 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t11_t12_level": {
       "label": "T11-T12 LEVEL",
-      "terms": ["t11-t12", "t11-t12 level", "t11-12", "t11-12 level", "t11 t12", "t11/t12"],
+      "terms": [
+        "t11-t12",
+        "t11-t12 level",
+        "t11-12",
+        "t11-12 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "t12_l1_level": {
       "label": "T12-L1 LEVEL",
-      "terms": ["t12-l1", "t12-l1 level", "t12-1", "t12-1 level", "t12 l1", "t12/l1"],
+      "terms": [
+        "t12-l1",
+        "t12-l1 level",
+        "t12-1",
+        "t12-1 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "l1_l2_level": {
       "label": "L1-L2 LEVEL",
-      "terms": ["l1-l2", "l1-l2 level", "l1-2", "l1-2 level", "l1 l2", "l1/l2"],
+      "terms": [
+        "l1-l2",
+        "l1-l2 level",
+        "l1-2",
+        "l1-2 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "l2_l3_level": {
       "label": "L2-L3 LEVEL",
-      "terms": ["l2-l3", "l2-l3 level", "l2-3", "l2-3 level", "l2 l3", "l2/l3"],
+      "terms": [
+        "l2-l3",
+        "l2-l3 level",
+        "l2-3",
+        "l2-3 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "l3_l4_level": {
       "label": "L3-L4 LEVEL",
-      "terms": ["l3-l4", "l3-l4 level", "l3-4", "l3-4 level", "l3 l4", "l3/l4"],
+      "terms": [
+        "l3-l4",
+        "l3-l4 level",
+        "l3-4",
+        "l3-4 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "l4_l5_level": {
       "label": "L4-L5 LEVEL",
-      "terms": ["l4-l5", "l4-l5 level", "l4-5", "l4-5 level", "l4 l5", "l4/l5"],
+      "terms": [
+        "l4-l5",
+        "l4-l5 level",
+        "l4-5",
+        "l4-5 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "l5_s1_level": {
       "label": "L5-S1 LEVEL",
-      "terms": ["l5-s1", "l5-s1 level", "l5-1", "l5-1 level", "l5 s1", "l5/s1"],
+      "terms": [
+        "l5-s1",
+        "l5-s1 level",
+        "l5-1",
+        "l5-1 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "s1_s2_level": {
       "label": "S1-S2 LEVEL",
-      "terms": ["s1-s2", "s1-s2 level", "s1-2", "s1-2 level", "s1 s2", "s1/s2"],
+      "terms": [
+        "s1-s2",
+        "s1-s2 level",
+        "s1-2",
+        "s1-2 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "s2_s3_level": {
       "label": "S2-S3 LEVEL",
-      "terms": ["s2-s3", "s2-s3 level", "s2-3", "s2-3 level", "s2 s3", "s2/s3"],
+      "terms": [
+        "s2-s3",
+        "s2-s3 level",
+        "s2-3",
+        "s2-3 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "s3_s4_level": {
       "label": "S3-S4 LEVEL",
-      "terms": ["s3-s4", "s3-s4 level", "s3-4", "s3-4 level", "s3 s4", "s3/s4"],
+      "terms": [
+        "s3-s4",
+        "s3-s4 level",
+        "s3-4",
+        "s3-4 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "s4_s5_level": {
       "label": "S4-S5 LEVEL",
-      "terms": ["s4-s5", "s4-s5 level", "s4-5", "s4-5 level", "s4 s5", "s4/s5"],
+      "terms": [
+        "s4-s5",
+        "s4-s5 level",
+        "s4-5",
+        "s4-5 level"
+      ],
       "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "spinal_canal_and_cord": {
@@ -7541,9 +7686,7 @@
         "rotator cuff tear",
         "rotator cuff tears",
         "full thickness rotator cuff tear",
-        "full-thickness rotator cuff tear",
         "partial thickness rotator cuff tear",
-        "partial-thickness rotator cuff tear",
         "high-grade partial-thickness tear",
         "articular surface tear",
         "bursal surface tear",
@@ -7700,7 +7843,10 @@
     },
     "humerus": {
       "label": "HUMERUS",
-      "headerAliases": ["UPPER ARM", "HUMERAL SHAFT"],
+      "headerAliases": [
+        "UPPER ARM",
+        "HUMERAL SHAFT"
+      ],
       "terms": [
         "humerus",
         "humeri",
@@ -7775,7 +7921,10 @@
     },
     "elbow": {
       "label": "ELBOW",
-      "headerAliases": ["ELBOW JOINT", "ELBOWS"],
+      "headerAliases": [
+        "ELBOW JOINT",
+        "ELBOWS"
+      ],
       "terms": [
         "elbow",
         "elbows",
@@ -7881,7 +8030,10 @@
     },
     "forearm": {
       "label": "FOREARM",
-      "headerAliases": ["RADIUS AND ULNA", "BOTH BONE FOREARM"],
+      "headerAliases": [
+        "RADIUS AND ULNA",
+        "BOTH BONE FOREARM"
+      ],
       "terms": [
         "forearm",
         "forearms",
@@ -7898,7 +8050,6 @@
         "radius fracture",
         "ulna fracture",
         "both bone forearm fracture",
-        "both-bone forearm fracture",
         "radial shaft fracture",
         "ulnar shaft fracture",
         "nightstick fracture",
@@ -7960,7 +8111,10 @@
     },
     "wrist": {
       "label": "WRIST",
-      "headerAliases": ["WRIST JOINT", "CARPAL BONES"],
+      "headerAliases": [
+        "WRIST JOINT",
+        "CARPAL BONES"
+      ],
       "terms": [
         "wrist",
         "wrists",
@@ -8141,7 +8295,12 @@
     },
     "hand_and_fingers": {
       "label": "HAND AND FINGERS",
-      "headerAliases": ["HAND", "HANDS", "FINGERS", "THUMB"],
+      "headerAliases": [
+        "HAND",
+        "HANDS",
+        "FINGERS",
+        "THUMB"
+      ],
       "terms": [
         "hand",
         "hands",
@@ -8583,7 +8742,6 @@
         "vertical tear",
         "longitudinal tear",
         "bucket handle tear",
-        "bucket-handle tear",
         "flap tear",
         "meniscal root tear",
         "posterior root tear",
@@ -8634,7 +8792,6 @@
         "patellar fracture",
         "bipartite patella",
         "osgood-schlatter",
-        "osgood schlatter",
         "tibial plateau fracture",
         "segond fracture",
         "reverse segond",
@@ -8644,7 +8801,6 @@
         "kissing contusions",
         "cartilage defect",
         "cartilage loss",
-        "full-thickness cartilage loss",
         "chondral flap",
         "chondral fissure",
         "focal chondral defect",
@@ -8696,7 +8852,9 @@
     },
     "femur": {
       "label": "FEMUR",
-      "headerAliases": ["FEMORAL SHAFT"],
+      "headerAliases": [
+        "FEMORAL SHAFT"
+      ],
       "terms": [
         "femur",
         "femurs",
@@ -8776,21 +8934,22 @@
         "femoral physis",
         "physeal bar",
         "physeal arrest",
-        "distal femoral osteochondroma",
-        "above-knee amputation"
+        "distal femoral osteochondroma"
       ],
       "defaultNormalPlaceholder": "[Intact without fracture or aggressive osseous lesion.]"
     },
     "tibia_and_fibula": {
       "label": "TIBIA AND FIBULA",
-      "headerAliases": ["TIB-FIB", "TIB FIB", "LOWER LEG"],
+      "headerAliases": [
+        "TIB-FIB",
+        "LOWER LEG"
+      ],
       "terms": [
         "tibia",
         "tibial",
         "fibula",
         "fibular",
         "tib-fib",
-        "tib fib",
         "tibia and fibula",
         "tibiofibular",
         "tibial plateau",
@@ -8886,7 +9045,6 @@
         "tibial diaphysis",
         "tibial epiphysis",
         "tibial physis",
-        "below-knee amputation",
         "high tibial osteotomy",
         "fibular harvest"
       ],
@@ -8894,7 +9052,11 @@
     },
     "ankle": {
       "label": "ANKLE",
-      "headerAliases": ["ANKLE JOINT", "ANKLE LIGAMENTS AND TENDONS", "ACHILLES TENDON"],
+      "headerAliases": [
+        "ANKLE JOINT",
+        "ANKLE LIGAMENTS AND TENDONS",
+        "ACHILLES TENDON"
+      ],
       "terms": [
         "ankle",
         "ankles",
@@ -9059,7 +9221,13 @@
     },
     "foot": {
       "label": "FOOT",
-      "headerAliases": ["FEET", "TOES", "FOREFOOT", "MIDFOOT", "HINDFOOT"],
+      "headerAliases": [
+        "FEET",
+        "TOES",
+        "FOREFOOT",
+        "MIDFOOT",
+        "HINDFOOT"
+      ],
       "terms": [
         "foot",
         "feet",
@@ -9208,7 +9376,6 @@
         "metatarsus adductus",
         "vertical talus",
         "rocker-bottom foot",
-        "rocker bottom foot",
         "charcot foot",
         "neuropathic osteoarthropathy",
         "neuropathic joint",
@@ -9358,10 +9525,7 @@
         "dislocation",
         "osseous lesion",
         "musculoskeletal",
-        "bone scan",
         "bone scintigraphy",
-        "three phase bone scan",
-        "whole body bone scan",
         "flare phenomenon",
         "osseous uptake",
         "increased osseous uptake",
@@ -9387,7 +9551,6 @@
         "clavicle",
         "clavicles",
         "clavicular",
-        "fractures",
         "osseous lesions",
         "lytic lesions",
         "blastic lesions",
@@ -9396,7 +9559,6 @@
         "sternoclavicular joints",
         "dislocations",
         "osseous metastases",
-        "marrow lesions",
         "aggressive periosteal reaction",
         "solid periosteal reaction",
         "lamellated periosteal reaction",
@@ -9412,7 +9574,6 @@
         "moth eaten",
         "permeative lesion",
         "permeative pattern",
-        "geographic lesion",
         "geographic lytic lesion",
         "well-defined lytic lesion",
         "ill-defined lytic lesion",
@@ -9427,11 +9588,7 @@
         "rings and arcs",
         "osteoid matrix",
         "ground glass matrix",
-        "ground-glass matrix",
-        "fluid-fluid levels",
-        "fluid-fluid level",
         "expansile lytic lesion",
-        "expansile lesion",
         "soft tissue component",
         "extraosseous soft tissue component",
         "primary bone tumor",
@@ -9504,7 +9661,6 @@
         "bone abscess",
         "osteitis",
         "osteomyelitis with abscess",
-        "fracture",
         "nondisplaced fracture",
         "displaced fracture",
         "comminuted fracture",
@@ -9533,7 +9689,6 @@
         "bayonet apposition",
         "cortical contact",
         "bone mineral density",
-        "marrow lesion",
         "marrow abnormality",
         "bone marrow lesion",
         "bone bruise",
@@ -9592,7 +9747,12 @@
     },
     "joints_and_cartilage": {
       "label": "JOINTS AND CARTILAGE",
-      "headerAliases": ["JOINTS", "JOINT SPACES", "ARTICULAR CARTILAGE", "CARTILAGE"],
+      "headerAliases": [
+        "JOINTS",
+        "JOINT SPACES",
+        "ARTICULAR CARTILAGE",
+        "CARTILAGE"
+      ],
       "terms": [
         "joint",
         "joints",
@@ -9696,7 +9856,6 @@
         "full-thickness chondral defect",
         "full thickness cartilage loss",
         "partial-thickness cartilage loss",
-        "partial thickness cartilage loss",
         "focal cartilage defect",
         "focal cartilage loss",
         "articular cartilage loss",
@@ -9856,7 +10015,9 @@
         "SUBCUTANEOUS TISSUES",
         "SOFT TISSUE STRUCTURES"
       ],
-      "absorbs": ["muscles_and_tendons"],
+      "absorbs": [
+        "muscles_and_tendons"
+      ],
       "terms": [
         "soft tissue",
         "soft tissues",
@@ -10170,7 +10331,12 @@
     },
     "bone_age_and_skeletal_maturity": {
       "label": "BONE AGE AND SKELETAL MATURITY",
-      "headerAliases": ["BONE AGE", "SKELETAL MATURITY", "PHYSES", "GROWTH PLATES"],
+      "headerAliases": [
+        "BONE AGE",
+        "SKELETAL MATURITY",
+        "PHYSES",
+        "GROWTH PLATES"
+      ],
       "terms": [
         "bone age",
         "skeletal maturity",
@@ -10198,7 +10364,6 @@
         "salter-harris v",
         "salter-harris 5",
         "salter-harris five",
-        "salter harris",
         "salter-harris fracture",
         "skeletal age",
         "skeletal maturation",
@@ -10302,7 +10467,11 @@
         "LOWER EXTREMITY ARTERIES",
         "ARTERIAL DUPLEX"
       ],
-      "absorbs": ["veins", "stents_grafts_and_access", "inferior_vena_cava"],
+      "absorbs": [
+        "veins",
+        "stents_grafts_and_access",
+        "inferior_vena_cava"
+      ],
       "terms": [
         "vascular",
         "vasculature",
@@ -10340,7 +10509,6 @@
         "aberrant artery",
         "aortic aneurysms",
         "aortic atheromas",
-        "aneurysm",
         "true aneurysm",
         "fusiform aneurysm",
         "mycotic aneurysm",
@@ -10475,7 +10643,6 @@
         "dorsalis pedis",
         "dorsalis pedis artery",
         "ankle brachial index",
-        "ankle-brachial index",
         "proximal common femoral artery",
         "mid common femoral artery",
         "distal common femoral artery",
@@ -10519,7 +10686,6 @@
         "lateral plantar artery",
         "plantar arteries",
         "resting ankle-brachial index",
-        "resting ankle brachial index",
         "exercise ankle-brachial index",
         "post-exercise ankle brachial index",
         "abnormal ankle-brachial index",
@@ -10849,7 +11015,6 @@
         "effort thrombosis",
         "venous thoracic outlet",
         "catheter-related thrombosis",
-        "catheter related thrombosis",
         "line-associated thrombosis",
         "picc-associated thrombosis",
         "picc thrombosis",
@@ -10937,7 +11102,10 @@
     },
     "inferior_vena_cava": {
       "label": "INFERIOR VENA CAVA",
-      "headerAliases": ["IVC", "INFERIOR VENA CAVA AND FILTER"],
+      "headerAliases": [
+        "IVC",
+        "INFERIOR VENA CAVA AND FILTER"
+      ],
       "terms": [
         "inferior vena cava",
         "ivc",
@@ -11613,7 +11781,6 @@
         "perfusion phase",
         "hyperemia",
         "double density sign",
-        "double-density sign",
         "gallbladder visualization",
         "gallbladder non-visualization",
         "sincalide",
@@ -11707,30 +11874,65 @@
         "cholecystokinin",
         "renogram",
         "t-one-half",
-        "superscan"
+        "superscan",
+        "dat scan",
+        "brain perfusion scan",
+        "amyloid pet",
+        "fdg pet brain",
+        "brain death scan",
+        "tau pet",
+        "striatal uptake",
+        "salivary gland scan",
+        "thyroid scan",
+        "whole body radioiodine scan",
+        "diagnostic whole body scan",
+        "parathyroid scan",
+        "sestamibi scan",
+        "rubidium pet",
+        "cardiac pet",
+        "v/q scan",
+        "vq scan",
+        "perfusion scan",
+        "lung perfusion scan",
+        "ventilation scan",
+        "normal perfusion scan",
+        "renal scan",
+        "renal perfusion scan",
+        "gi bleeding scan",
+        "meckel scan",
+        "bone scan",
+        "whole body bone scan"
       ],
       "defaultNormalPlaceholder": "[Physiologic radiotracer distribution without abnormal focal uptake.]"
     },
     "history": {
       "label": "HISTORY",
-      "headerAliases": ["INDICATION", "CLINICAL INDICATION", "REASON FOR EXAM"],
-      "role": "header",
+      "headerAliases": [
+        "INDICATION",
+        "CLINICAL INDICATION",
+        "REASON FOR EXAM"
+      ],
       "terms": [
         "clinical history",
         "indication",
-        "history of",
         "presenting complaint",
         "history",
-        "[History]:",
         "reason for exam"
       ],
       "defaultNormalPlaceholder": "[As provided by the ordering clinician.]"
     },
     "technique": {
       "label": "TECHNIQUE",
-      "headerAliases": ["PROTOCOL", "EXAMINATION TECHNIQUE", "EXAM TECHNIQUE", "SEQUENCES"],
-      "role": "header",
-      "absorbs": ["side", "limitations"],
+      "headerAliases": [
+        "PROTOCOL",
+        "EXAMINATION TECHNIQUE",
+        "EXAM TECHNIQUE",
+        "SEQUENCES"
+      ],
+      "absorbs": [
+        "side",
+        "limitations"
+      ],
       "terms": [
         "technique",
         "protocol",
@@ -11965,8 +12167,10 @@
     },
     "side": {
       "label": "SIDE",
-      "headerAliases": ["LATERALITY", "SIDE OF EXAMINATION"],
-      "role": "header",
+      "headerAliases": [
+        "LATERALITY",
+        "SIDE OF EXAMINATION"
+      ],
       "terms": [
         "right side",
         "left side",
@@ -11979,8 +12183,11 @@
     },
     "comparison": {
       "label": "COMPARISON",
-      "headerAliases": ["PRIOR STUDIES", "COMPARISON STUDIES", "PRIORS"],
-      "role": "header",
+      "headerAliases": [
+        "PRIOR STUDIES",
+        "COMPARISON STUDIES",
+        "PRIORS"
+      ],
       "terms": [
         "comparison",
         "compared to",
@@ -11995,8 +12202,11 @@
     },
     "limitations": {
       "label": "LIMITATIONS",
-      "headerAliases": ["TECHNICAL QUALITY", "EXAM QUALITY", "LIMITATIONS OF THE EXAMINATION"],
-      "role": "header",
+      "headerAliases": [
+        "TECHNICAL QUALITY",
+        "EXAM QUALITY",
+        "LIMITATIONS OF THE EXAMINATION"
+      ],
       "terms": [
         "limitation",
         "limitations",
@@ -12029,7 +12239,10 @@
     },
     "incidental_findings": {
       "label": "INCIDENTAL FINDINGS",
-      "headerAliases": ["INCIDENTAL", "INCIDENTAL NOTE"],
+      "headerAliases": [
+        "INCIDENTAL",
+        "INCIDENTAL NOTE"
+      ],
       "terms": [
         "incidental",
         "incidental finding",
@@ -12041,8 +12254,14 @@
     },
     "other": {
       "label": "OTHER",
-      "headerAliases": ["OTHER FINDINGS", "ADDITIONAL FINDINGS", "REMAINDER OF THE EXAMINATION"],
-      "absorbs": ["incidental_findings"],
+      "headerAliases": [
+        "OTHER FINDINGS",
+        "ADDITIONAL FINDINGS",
+        "REMAINDER OF THE EXAMINATION"
+      ],
+      "absorbs": [
+        "incidental_findings"
+      ],
       "terms": [
         "other findings",
         "otherwise unremarkable",
@@ -12055,16 +12274,31 @@
     },
     "impression": {
       "label": "IMPRESSION",
-      "headerAliases": ["CONCLUSION", "SUMMARY", "IMPRESSION AND RECOMMENDATION"],
-      "role": "closing",
-      "absorbs": ["recommendation", "critical_result_communication"],
-      "terms": ["impression", "in summary", "in conclusion", "impressions"],
+      "headerAliases": [
+        "CONCLUSION",
+        "SUMMARY",
+        "IMPRESSION AND RECOMMENDATION"
+      ],
+      "absorbs": [
+        "recommendation",
+        "critical_result_communication"
+      ],
+      "terms": [
+        "impression",
+        "in summary",
+        "in conclusion",
+        "impressions"
+      ],
       "defaultNormalPlaceholder": "[Dictated by the interpreting radiologist.]"
     },
     "recommendation": {
       "label": "RECOMMENDATION",
-      "headerAliases": ["RECOMMENDATIONS", "FOLLOW-UP", "RECOMMEND", "FOLLOW-UP RECOMMENDATIONS"],
-      "role": "closing",
+      "headerAliases": [
+        "RECOMMENDATIONS",
+        "FOLLOW-UP",
+        "RECOMMEND",
+        "FOLLOW-UP RECOMMENDATIONS"
+      ],
       "terms": [
         "recommendation",
         "follow-up recommended",
@@ -12079,8 +12313,11 @@
     },
     "critical_result_communication": {
       "label": "CRITICAL RESULT COMMUNICATION",
-      "headerAliases": ["CRITICAL RESULTS", "CRITICAL FINDINGS", "COMMUNICATION"],
-      "role": "closing",
+      "headerAliases": [
+        "CRITICAL RESULTS",
+        "CRITICAL FINDINGS",
+        "COMMUNICATION"
+      ],
       "terms": [
         "critical result",
         "critical finding",
