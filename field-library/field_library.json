@@ -6,6 +6,8 @@
       "headerAliases": [
         "INDICATION",
         "CLINICAL INDICATION",
+        "PURPOSE",
+        "HX",
         "REASON FOR EXAM"
       ],
       "terms": [
@@ -2818,7 +2820,7 @@
         "near occlusion of the internal carotid artery",
         "near occlusion of the carotid"
       ],
-      "defaultNormalPlaceholder": "[Patent without significant stenosis, occlusion, or dissection.]"
+      "defaultNormalPlaceholder": "[Unremarkable.]"
     },
     "lungs": {
       "label": "LUNGS",
